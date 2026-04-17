@@ -4,6 +4,11 @@
 
 > An AI-powered Chrome Extension (Manifest V3) that extracts the core content from any webpage and provides interactive, customizable summaries automatically using Google's **Gemini 3 Flash Preview** API.
 
+## 🎥 Demo Video
+
+[![Fast Reader Demo Tutorial](https://img.youtube.com/vi/YOUR_YOUTUBE_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID)
+*(Click the image above to watch the full feature demo on YouTube! Note for author: replace YOUR_YOUTUBE_VIDEO_ID with your actual YouTube ID)*
+
 ## Features
 
 - **Pristine Content Extraction:** Uses Mozilla's `Readability.js` to strip away ads, navbars, sidebars, and paywall overlays to grab just the article text. Handles modern Single Page Applications (SPAs) gracefully.
